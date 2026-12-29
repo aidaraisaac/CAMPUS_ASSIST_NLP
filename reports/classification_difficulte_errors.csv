@@ -1,0 +1,26 @@
+question_id,question,passage_id,difficulte,prediction
+CH1-Q002,Quelles sont formes du langage naturel ?,CH1-P001,facile,moyenne
+CH1-Q009,Quelle classe la règle de décision choisit-elle pour le SMS « Félicitations ! Vous avez gagné 500 000 FCFA. Cliquez ici » et pourquoi ?,CH1-P005,facile,moyenne
+CH1-Q023,Quels défis spécifiques les langues nationales burkinabè posent-elles au NLP ?,CH1-P019,moyenne,facile
+CH2-Q012,"Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",CH2-P012,difficile,moyenne
+CH2-Q013,Pourquoi la conversion en minuscules peut-elle être contre-productive dans certains cas ? Donnez des exemples.,CH2-P013,facile,moyenne
+CH2-Q015,"À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",CH2-P015,facile,moyenne
+CH2-Q021,"Dans l’exemple « la ferme », quelle séquence d’étiquettes le modèle de Markov caché (HMM) choisit-il et avec quelles probabilités ?",CH2-P021,difficile,moyenne
+CH3-Q002,Quelle propriété essentielle une bonne représentation vectorielle d’un texte doit-elle vérifier ?,CH3-P001,facile,moyenne
+CH3-Q003,"Avec V = (le, réseau, est, rapide, lent, internet), quel est le vecteur du document D3 « Internet est rapide » ?",CH3-P002,facile,difficile
+CH3-Q005,"Pour N = 10 000 documents et d = 50 000 mots, quelle mémoire faut-il pour une matrice dense (64 bits) et pour une matrice creuse au format CSR ?",CH3-P004,difficile,moyenne
+CH3-Q010,Comment le format CSR stocke-t-il une matrice creuse ?,CH3-P009,difficile,moyenne
+CH3-Q011,Quelle est l’intuition de la pondération TF-IDF ?,CH3-P010,facile,moyenne
+CH4-Q012,Pourquoi lisse-t-on les probabilités dans Naive Bayes ?,CH4-P012,difficile,moyenne
+CH4-Q021,Qu’est-ce que la fuite d’information (data leakage) en NLP et comment l’éviter ?,CH4-P021,moyenne,facile
+CH5-Q007,Comment les embeddings sont-ils appris ?,CH5-P007,difficile,moyenne
+CH5-Q012,"Dans l’exemple Word2Vec avec « réseau » comme mot central, quelle est P(connexion | réseau) et la perte associée ?",CH5-P011,difficile,moyenne
+CH5-Q021,"Que donne l’étape de rétropropagation de l’exemple (η = 0,5) ?",CH5-P020,difficile,moyenne
+CH5-Q026,Quel modèle précis recommande-t-on pour traiter le mooré ?,CH5-P025,moyenne,facile
+CH6-Q011,Combien de paramètres compte l’attention multi-têtes pour d = 512 et h = 8 ?,CH6-P011,moyenne,difficile
+CH6-Q020,Combien de paramètres compte GPT-4 ?,CH6-P019,facile,difficile
+CH7-Q004,Comment le système décide-t-il de la catégorie du message « Je ne peux plus accéder à Internet » ?,CH7-P004,facile,moyenne
+CH7-Q006,Quelles sont les étapes de la chaîne de traitement d’un classificateur lors de la prédiction ?,CH7-P006,facile,moyenne
+CH7-Q009,Qu’est-ce que l’analyse des sentiments et quelles catégories utilise-t-on fréquemment ?,CH7-P009,facile,moyenne
+CH7-Q019,"Pour VP = 40, VN = 45, FP = 5, FN = 10, que valent l’exactitude, la précision, le rappel et le F1 ?",CH7-P017,moyenne,facile
+CH7-Q020,Quelles responsabilités éthiques le développement d’applications NLP implique-t-il ?,CH7-P018,moyenne,facile

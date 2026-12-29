@@ -43,3 +43,7 @@ if __name__ == "__main__":
     for s in ["Qu’est-ce que l’auto-attention ?", "Ce n’est pas possible",
               "TF-IDF et BERT", "La valeur de pi est 3,14"]:
         print(s, "->", tokenize(s))
+
+def tokenize_nostop(text: str) -> list[str]:
+    """Variante C : tokenisation + suppression des mots vides."""
+    return remove_stopwords(tokenize(text))

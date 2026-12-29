@@ -1,0 +1,19 @@
+question_id,question,passage_id,type,prediction
+CH1-Q014,Que cherche-t-on à minimiser lors de l’apprentissage supervisé et comment l’exprime-t-on ?,CH1-P008,définition,explication
+CH1-Q015,Comment la régression logistique calcule-t-elle la probabilité de la classe 1 ?,CH1-P009,explication,calcul
+CH1-Q019,Comment estime-t-on P̂(wi | wi−1) dans un modèle bigramme ?,CH1-P015,définition,calcul
+CH2-Q012,"Comment BPE représente-t-il le mot nouveau « lentement », et pourquoi plus aucun mot n’est-il « hors vocabulaire » ?",CH2-P012,calcul,explication
+CH2-Q015,"À quoi servent les jetons génériques (placeholders) comme <url>, <tel> et <num> ?",CH2-P015,factuelle,calcul
+CH3-Q007,"Quelles sont les trois variantes du Bag of Words et que valent-elles pour D = « le réseau est lent le soir et le matin » avec V = (le, réseau, lent, soir) ?",CH3-P006,comparaison,calcul
+CH3-Q010,Comment le format CSR stocke-t-il une matrice creuse ?,CH3-P009,explication,définition
+CH3-Q012,"Comment définit-on tfidf(t, D) et l’IDF, et quelles sont les valeurs extrêmes de l’IDF ?",CH3-P011,définition,énumération
+CH3-Q025,Comment fonctionne un moteur de recherche fondé sur TF-IDF ?,CH3-P022,procédure,explication
+CH4-Q017,À quoi sert la régularisation L2 et que signifie le paramètre C de scikit-learn ?,CH4-P017,explication,calcul
+CH4-Q019,Comment comparer Naive Bayes et la régression logistique ?,CH4-P019,comparaison,explication
+CH5-Q007,Comment les embeddings sont-ils appris ?,CH5-P007,explication,calcul
+CH6-Q009,À quoi sert le masque causal et quelle forme prend la matrice des poids ?,CH6-P009,explication,calcul
+CH6-Q010,Qu’apporte l’attention multi-têtes ?,CH6-P010,explication,définition
+CH6-Q020,Combien de paramètres compte GPT-4 ?,CH6-P019,factuelle,calcul
+CH7-Q006,Quelles sont les étapes de la chaîne de traitement d’un classificateur lors de la prédiction ?,CH7-P006,procédure,énumération
+CH7-Q020,Quelles responsabilités éthiques le développement d’applications NLP implique-t-il ?,CH7-P018,explication,énumération
+CH7-Q023,Que demande le mini-projet de classification de messages clients ?,CH7-P021,procédure,définition
